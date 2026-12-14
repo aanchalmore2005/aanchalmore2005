@@ -57,11 +57,11 @@
   <tr>
     <td align="center" width="340">
       <b>Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=c,html,css,js,java,kotlin,python" />
+      <img src="https://skillicons.dev/icons?i=c,html,css,js,java,python" />
     </td>
     <td align="center" width="340">
       <b>Frameworks & Development</b><br><br>
-      <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,vite,gradle" />
+      <img src="https://skillicons.dev/icons?i=react,nodejs,flask,vite,gradle" />
     </td>
   </tr>
 
@@ -69,9 +69,6 @@
     <td align="center" width="340">
       <b>Databases & Backend</b><br><br>
       <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-      <br><br>
-      <img src="https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens"/>
-      <img src="https://img.shields.io/badge/Socket.io-black?style=flat-square&logo=socket.io"/>
     </td>
 
 
